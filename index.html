@@ -1,1 +1,350 @@
 
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Descubre el mundo del desarrollo de software, la programación y la inteligencia artificial.">
+
+    <title>Código Inteligente | El mundo del software</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            color: #e8edf5;
+            background-color: #0b1220;
+        }
+
+        header {
+            background: linear-gradient(135deg, #101d35, #25205a);
+            color: white;
+            padding: 30px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 38px;
+            margin-bottom: 5px;
+        }
+
+        header p {
+            color: #b8c7e8;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #65d6ff;
+        }
+
+        main {
+            max-width: 1050px;
+            margin: auto;
+            padding: 30px 20px;
+        }
+
+        section {
+            margin-bottom: 45px;
+        }
+
+        h2 {
+            color: #65d6ff;
+        }
+
+        h3 {
+            color: #a78bfa;
+        }
+
+        .intro {
+            background-color: #17243a;
+            padding: 30px;
+            border-radius: 15px;
+            border-left: 5px solid #65d6ff;
+        }
+
+        .boton {
+            display: inline-block;
+            background-color: #635bdb;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 8px;
+            text-decoration: none;
+            margin-top: 10px;
+        }
+
+        .boton:hover {
+            background-color: #8179f5;
+        }
+
+        .tarjetas {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        article {
+            background-color: #17243a;
+            padding: 18px;
+            border-radius: 12px;
+            transition: transform 0.3s;
+        }
+
+        article:hover {
+            transform: translateY(-5px);
+        }
+
+        article img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 9px;
+        }
+
+        .proceso {
+            background-color: #17243a;
+            padding: 25px;
+            border-radius: 15px;
+        }
+
+        .proceso li {
+            margin-bottom: 12px;
+        }
+
+        .codigo {
+            background-color: #080e19;
+            padding: 20px;
+            border-radius: 10px;
+            color: #8de1b5;
+            overflow-x: auto;
+        }
+
+        .recursos {
+            background-color: #17243a;
+            padding: 25px;
+            border-radius: 15px;
+        }
+
+        .recursos a {
+            color: #65d6ff;
+        }
+
+        footer {
+            background-color: #070d18;
+            color: #aebbd0;
+            text-align: center;
+            padding: 25px;
+        }
+
+        @media (max-width: 700px) {
+            .tarjetas {
+                grid-template-columns: 1fr;
+            }
+
+            header h1 {
+                font-size: 29px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Código Inteligente</h1>
+        <p>Explorando el mundo detrás del software</p>
+
+        <nav aria-label="Navegación principal">
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#tecnologias">Tecnologías</a></li>
+                <li><a href="#desarrollo">Desarrollo</a></li>
+                <li><a href="#codigo">Programación</a></li>
+                <li><a href="#recursos">Recursos</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="intro" id="inicio">
+            <h2>¿Alguna vez te has preguntado cómo nace una aplicación?</h2>
+
+            <p>
+                Detrás de cada aplicación, videojuego o plataforma digital
+                existe un mundo de ideas, creatividad y programación.
+                El desarrollo de software permite transformar problemas
+                cotidianos en soluciones tecnológicas.
+            </p>
+
+            <p>
+                En esta página descubrirás algunas de las tecnologías,
+                herramientas y procesos que hacen posible la creación
+                de los programas que utilizamos diariamente.
+            </p>
+
+            <a href="#desarrollo" class="boton">
+                Descubrir el proceso
+            </a>
+        </section>
+
+        <section id="tecnologias">
+            <h2>Tecnologías que están transformando el mundo</h2>
+
+            <div class="tarjetas">
+
+                <article>
+                    <img
+                    src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?w=800"
+                    alt="Código de programación en una pantalla">
+
+                    <h3>Programación</h3>
+
+                    <p>
+                        Es el proceso de crear instrucciones que permiten
+                        a las computadoras ejecutar tareas y resolver problemas.
+                    </p>
+                </article>
+
+                <article>
+                    <img
+                    src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800"
+                    alt="Representación tecnológica de inteligencia artificial">
+
+                    <h3>Inteligencia artificial</h3>
+
+                    <p>
+                        Permite desarrollar sistemas capaces de analizar
+                        información, reconocer patrones y generar respuestas.
+                    </p>
+                </article>
+
+                <article>
+                    <img
+                    src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=800"
+                    alt="Servidores y tecnología informática">
+
+                    <h3>Ciberseguridad</h3>
+
+                    <p>
+                        Protege aplicaciones, sistemas y datos frente
+                        a amenazas y accesos no autorizados.
+                    </p>
+                </article>
+
+            </div>
+        </section>
+
+        <section class="proceso" id="desarrollo">
+            <h2>¿Cómo se desarrolla un software?</h2>
+
+            <p>
+                Crear un programa requiere planificación y diferentes
+                etapas de trabajo. Generalmente, el proceso incluye:
+            </p>
+
+            <ol>
+                <li><strong>Identificación:</strong> reconocer el problema que se desea resolver.</li>
+
+                <li><strong>Planificación:</strong> organizar las ideas y definir los objetivos.</li>
+
+                <li><strong>Diseño:</strong> crear la estructura y apariencia del sistema.</li>
+
+                <li><strong>Programación:</strong> escribir el código utilizando lenguajes de programación.</li>
+
+                <li><strong>Pruebas:</strong> identificar errores y comprobar que todo funcione correctamente.</li>
+
+                <li><strong>Implementación:</strong> poner el software a disposición de los usuarios.</li>
+            </ol>
+        </section>
+
+        <section id="codigo">
+            <h2>La programación comienza con una idea</h2>
+
+            <p>
+                Los lenguajes de programación permiten comunicarnos
+                con las computadoras mediante instrucciones.
+                Por ejemplo, este es un pequeño programa escrito en Python:
+            </p>
+
+            <div class="codigo">
+                <pre>
+# Mi primer programa
+
+nombre = "Desarrollador"
+
+print("¡Bienvenido al mundo del software!")
+print("Hoy comienza tu camino como", nombre)
+                </pre>
+            </div>
+
+            <p>
+                Aunque es un ejemplo sencillo, representa el primer paso
+                para crear programas más complejos.
+            </p>
+        </section>
+
+        <section class="recursos" id="recursos">
+            <h2>Tu próximo paso como desarrollador</h2>
+
+            <p>
+                Aprender programación es un proceso continuo.
+                Estos recursos pueden ayudarte a desarrollar nuevas habilidades:
+            </p>
+
+            <ul>
+                <li>
+                    <a href="https://www.python.org/"
+                    target="_blank" rel="noopener noreferrer">
+                    Python - Aprende sobre el lenguaje
+                    </a>
+                </li>
+
+                <li>
+                    <a href="https://developer.mozilla.org/es/"
+                    target="_blank" rel="noopener noreferrer">
+                    MDN - Desarrollo web
+                    </a>
+                </li>
+
+                <li>
+                    <a href="https://github.com/"
+                    target="_blank" rel="noopener noreferrer">
+                    GitHub - Proyectos y código
+                    </a>
+                </li>
+
+                <li>
+                    <a href="https://www.freecodecamp.org/espanol/"
+                    target="_blank" rel="noopener noreferrer">
+                    freeCodeCamp - Aprende programación
+                    </a>
+                </li>
+            </ul>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Proyecto de práctica HTML5 y CSS3</p>
+        <p>Código Inteligente | Innovación, creatividad y tecnología</p>
+        <p>El futuro se construye línea por línea.</p>
+        <p>kelvin isaias mañon calderon</p>
+    </footer>
+
+</body>
+</html>
